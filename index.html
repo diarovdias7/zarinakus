@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12 Тем – Современный Шаблон</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+        font-family: 'Roboto', sans-serif;
+        background: linear-gradient(135deg, #100f0f, #141110);
+        min-height: 100vh;
+        padding: 40px 20px;
+    }
+    h1 {
+        text-align: center;
+        font-size: 2rem;
+        color: #fff;
+        margin-bottom: 40px;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 50px;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .card {
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        border-radius: 15px;
+        padding: 20px;
+        text-align: center;
+        color: #fff;
+        font-weight: bold;
+        font-size: 1.1rem;
+        text-decoration: none;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        transform: translateY(30px);
+        opacity: 0;
+        transition: all 0.6s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    .card.visible {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    .card img {
+        width: 50px;
+        margin-bottom: 15px;
+        transition: transform 0.4s ease;
+    }
+    .card:hover img {
+        transform: rotate(15deg) scale(1.2);
+    }
+    .card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+    }
+    @media (max-width: 600px){
+        h1 { font-size: 2rem; }
+        .card { font-size: 1rem; padding: 15px; }
+    }
+</style>
+</head>
+<body>
+<body>
+    <!-- Шапка -->
+    <div style="text-align:center; margin-bottom:40px; padding:30px; background: linear-gradient(135deg, #6a11cb, #2575fc); border-radius:20px; color:#fff;">
+        <h1 style="margin-bottom:10px; font-size:2rem; text-shadow:2px 2px 5px rgba(0,0,0,0.3);">
+            КГК Учреждение "Костанайский Гуманитарный Колледж"
+        </h1>
+        <p style="margin-bottom:20px; font-size:1.2rem; text-shadow:1px 1px 3px rgba(0,0,0,0.2);">
+            Кусниярова З.М. - преподаватель английского языка
+        </p>
+        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:15px;">
+            <a href="content.html" target="_blank" 
+   style="padding:12px 25px; background:#ff7f50; color:#fff; text-decoration:none; border-radius:10px; font-weight:bold;">
+   Content
+</a>
+            <a href="structure.html" target="_blank" 
+   style="padding:12px 25px; background:#32cd32; color:#fff; text-decoration:none; border-radius:10px; font-weight:bold;">
+   Structure
+</a>
+            <a href="references.html" target="_blank" 
+   style="padding:12px 25px; background:#ffa500; color:#fff; text-decoration:none; border-radius:10px; font-weight:bold;">
+   References
+</a>
+            <a href="checklist.html" target="_blank" 
+   style="padding:12px 25px; background:#1e90ff; color:#fff; text-decoration:none; border-radius:10px; font-weight:bold;">
+   Checklist
+</a>
+        </div>
+    </div>
+
+    <!-- Далее идет твоя сетка с 24 карточками -->
+    <div class="grid">
+        <!-- карточки -->
+    </div>
+</body>
+<!-- Шапка с названием курса -->
+<div style="text-align:center; margin-bottom:30px; padding:20px; background: rgba(0,0,0,0.2); border-radius:15px;">
+    <p style="color:#fff; font-size:1.1rem; line-height:1.4; text-shadow: 1px 1px 3px rgba(0,0,0,0.2);">
+        English Language. Collection of Didactic Materials for 1st-year Students<br>
+        «Английский язык. Сборник дидактических материалов для обучающихся 1-го курса гуманитарного направления (сборник упражнений, карточек и заданий)»
+    </p>
+</div>
+
+<div class="grid">
+    <a href="theme1.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2025_09/large.file_4574414.jpg.785fc60a5855bee84877e20f57814ced.jpg" alt="Theme 1 – Legend or Truth" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 1. Legend or Truth</span>
+</a>
+    <a href="theme2.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2026_03/large.1nh4qudz7gg1i67vfile_2185447.jpg.5b13e4022ebae84268a44c43f8462479.jpg" alt="Theme 2 - The Wildest Dream" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 2.The Wildest Dream</span>
+</a>
+<a href="theme3.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2026_03/large.b5zb3gg5nbso6zx0file_2185481.jpg.ce7938f947a9ce4fc93096fc15749cba.jpg" alt="Theme 3 - Discussing Controversial Issues" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 3. Discussing Controversial Issues</span>
+</a>
+<a href="theme4.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2025_01/large.IMG_20250118_195457_724.jpg.cd975988141e41f799083ea3c4724ed1.jpg" alt="Theme 4 - The Virtual Reality" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 4. The virtual Reality</span>
+</a>
+ <a href="theme5.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2025_12/small.file_1109955.jpg.6f9eecd5484fd4ca315fe8161fe19ff1.jpg" alt="Theme 5 – Out of This World" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 5. Out of This World</span>
+</a>
+    <a href="theme6.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2026_03/large.b5zb3gg5nbso6zx0file_2185481.jpg.ce7938f947a9ce4fc93096fc15749cba.jpg" alt="Theme 6 - Stress and Fear" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 6. Stress and Fear</span>
+</a>
+<a href="theme7.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2026_03/large.b5zb3gg5nbso6zx0file_2185481.jpg.ce7938f947a9ce4fc93096fc15749cba.jpg" alt="Theme 7 - Creativity and Imagination" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 7. Creativity and Imagination</span>
+</a>
+<a href="theme8.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2025_01/large.IMG_20250118_195457_724.jpg.cd975988141e41f799083ea3c4724ed1.jpg" alt="Theme 8 - Teen's Problems" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 8. Teen's Problems</span>
+</a>
+ <a href="theme9.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2025_09/large.file_4574414.jpg.785fc60a5855bee84877e20f57814ced.jpg" alt="Theme 9 - Reading for Pleasure" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 9. Reading for Pleasure</span>
+</a>
+    <a href="theme10.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2026_03/large.1nh4qudz7gg1i67vfile_2185447.jpg.5b13e4022ebae84268a44c43f8462479.jpg" alt="Theme 10 - Different Ways of Living" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 10.Different Ways of Living</span>
+</a>
+<a href="theme11.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2026_03/large.b5zb3gg5nbso6zx0file_2185481.jpg.ce7938f947a9ce4fc93096fc15749cba.jpg" alt="Theme 11 - Amazing Places" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 10. Amazing Places</span>
+</a>
+<a href="theme12.html" target="_blank" 
+   style="display:inline-block; text-decoration:none; text-align:center; width:200px; border-radius:10px; overflow:hidden; border:2px solid #2575fc;">
+    <img src="https://forum.yesai.su/uploads/monthly_2025_01/large.IMG_20250118_195457_724.jpg.cd975988141e41f799083ea3c4724ed1.jpg" alt="Theme 12 - Into the Future" style="width:100%; display:block;">
+    <span style="display:block; background:#2575fc; color:#fff; padding:6px; font-weight:bold;">Theme 12. Into the Future</span>
+</a>
+
+</div>
+
+<script>
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.2 });
+
+    cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
